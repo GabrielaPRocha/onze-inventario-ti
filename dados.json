@@ -1154,14 +1154,14 @@
     "_hist": []
   },
   {
-    "nome": "FRANCIANE PEDRONI",
+    "nome": "Spare",
     "fabricante": "DELL",
     "modelo": "LATITUDE 5430",
     "sn": "6HNRLY3",
     "ativo": "282",
     "carregador": "283",
-    "status": "Em uso",
-    "formatado": "",
+    "status": "Estoque",
+    "formatado": "Não",
     "avariado": "",
     "garantia": "",
     "vendor": "DELL",
@@ -1186,6 +1186,11 @@
         "type": "note",
         "text": "Status: \"Estoque\" → \"Em uso\"",
         "date": "17/06/2026"
+      },
+      {
+        "type": "note",
+        "text": "Status: \"Em uso\" → \"Estoque\"",
+        "date": "03/11/2026"
       }
     ]
   },
