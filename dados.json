@@ -2964,15 +2964,15 @@
     ]
   },
   {
-    "nome": "SPARE ONZE",
+    "nome": "Luan Bernardino",
     "fabricante": "LENOVO",
     "modelo": "THINKPAD T490 (2020)",
     "sn": "PE0692JC",
     "ativo": "372",
     "carregador": "373",
-    "status": "Estoque",
-    "formatado": "Sim",
-    "avariado": "NÃO",
+    "status": "Em uso",
+    "formatado": "Não",
+    "avariado": "",
     "garantia": "",
     "vendor": "LENOVO",
     "nf": "195416",
@@ -2980,8 +2980,19 @@
     "valor": "6651.53",
     "old_user": "SANDRA DAYAN",
     "obs": "",
-    "cargo": "",
-    "_hist": []
+    "cargo": "Analista de Operações",
+    "_hist": [
+      {
+        "type": "user",
+        "text": "Luan Bernardino",
+        "date": "26/11/2026"
+      },
+      {
+        "type": "note",
+        "text": "Status: \"Estoque\" → \"Em uso\"",
+        "date": "26/11/2026"
+      }
+    ]
   },
   {
     "nome": "CAIO EIKI",
