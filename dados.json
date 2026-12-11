@@ -1080,7 +1080,7 @@
     "sn": "GNWRQK3HQQ",
     "ativo": "565",
     "carregador": "566",
-    "status": "Estoque",
+    "status": "Em uso",
     "formatado": "",
     "avariado": "",
     "garantia": "",
@@ -1091,7 +1091,13 @@
     "old_user": "RODRIGO BRUNO",
     "obs": "",
     "cargo": "",
-    "_hist": []
+    "_hist": [
+      {
+        "type": "note",
+        "text": "Status: \"Estoque\" → \"Em uso\"",
+        "date": "11/12/2026"
+      }
+    ]
   },
   {
     "nome": "EMILLY CARVALHO",
