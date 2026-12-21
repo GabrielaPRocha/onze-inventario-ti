@@ -4772,11 +4772,11 @@
     "_hist": []
   },
   {
-    "nome": "ANGELICA SALADO",
+    "nome": "Naia Maia",
     "fabricante": "LENOVO",
     "modelo": "E14 ULTRA5",
     "sn": "PE0EC4WV",
-    "ativo": "",
+    "ativo": "655",
     "carregador": "",
     "status": "Em uso",
     "formatado": "",
@@ -4788,7 +4788,7 @@
     "valor": "",
     "old_user": "NOVO",
     "obs": "",
-    "cargo": "DIRETORA DE OPERAÇÕES",
+    "cargo": "Analista de Operações",
     "_hist": [
       {
         "type": "note",
