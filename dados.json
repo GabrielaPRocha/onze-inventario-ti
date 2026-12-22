@@ -198,7 +198,7 @@
     "_hist": []
   },
   {
-    "nome": "GUSTAVO LORONHA",
+    "nome": "Rainner Bergh",
     "fabricante": "LENOVO",
     "modelo": "THINKPAD T490",
     "sn": "PE065JQE",
@@ -206,20 +206,25 @@
     "carregador": "70",
     "status": "Em uso",
     "formatado": "",
-    "avariado": "NÃO",
+    "avariado": "",
     "garantia": "",
     "vendor": "DIGITAL WORK",
     "nf": "6250",
     "data": "12/17/2020",
     "valor": "",
-    "old_user": "ARIANE CRISTINE DESTRO RAMAZOTTI",
+    "old_user": "GUSTAVO LORONHA/ARIANE CRISTINE DESTRO RAMAZOTTI",
     "obs": "",
-    "cargo": "",
+    "cargo": "Gerente de operações",
     "_hist": [
       {
         "type": "note",
         "text": "Status: \"NÃO definido\" --> \"Em uso\"",
         "date": "18/05/2026"
+      },
+      {
+        "type": "user",
+        "text": "Rainner Bergh",
+        "date": "22/12/2026"
       }
     ]
   },
